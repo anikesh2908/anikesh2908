@@ -44,13 +44,12 @@
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=anikesh2908&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=anikesh2908&layout=compact&theme=tokyonight&hide_border=true)
 
 ### 🔥 Contribution Streak
-
-![GitHub Streak]### 🔥 GitHub Contribution Streak
+ 🔥 GitHub Contribution Streak
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=anikesh2908&theme=tokyonight&hide_border=true&border_radius=10)
 ### 🤝 Connect With Me
