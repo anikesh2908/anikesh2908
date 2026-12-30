@@ -50,8 +50,9 @@
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ANIKESH KUMAR&theme=tokyonight&hide_border=true)
+![GitHub Streak]### 🔥 GitHub Contribution Streak
 
+![GitHub Streak](https://streak-stats.demolab.com?user=anikesh2908&theme=tokyonight&hide_border=true&border_radius=10)
 ### 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/anikesh2908)
