@@ -50,7 +50,7 @@
 
 ### 🔥 Contribution Streak
 
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR-GITHUB-USERNAME&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=ANIKESH KUMAR&theme=tokyonight&hide_border=true)
 
 ### 🤝 Connect With Me
 
